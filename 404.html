@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es-MX">
+    <head>
+        <!-- CONFIGURACIÓN GENERAL -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta name="theme-color" content="#090909" />
+        <meta name="color-scheme" content="dark" />
+
+        <title>404 | Página no encontrada - Ricxrdez Services</title>
+
+        <meta
+            name="description"
+            content="La página que buscas no está disponible o no existe. Regresa a Ricxrdez Services." />
+
+        <meta name="robots" content="noindex, follow" />
+
+        <!-- LOGOTIPO -->
+        <link rel="icon" type="image/svg+xml" href="recursos-visuales/ricxrdez.svg" />
+
+        <!-- TIPOGRAFÍA -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+            rel="stylesheet" />
+
+        <!-- ESTILOS PRINCIPALES -->
+        <link rel="stylesheet" href="recursos-logicos/index.css" />
+    </head>
+
+    <body>
+        <!-- =================================================
+         PÁGINA DE ERROR
+         ================================================= -->
+
+        <main class="error-page">
+            <div class="error-container">
+
+                <!-- CÓDIGO DE ERROR -->
+                <div class="error-content">
+
+                    <h1 class="error-code">404</h1>
+
+                    <h2 class="error-title">Esta página no existe.</h2>
+
+                    <p class="error-message">
+                        Parece que el contenido que buscas no está disponible, ha cambiado de dirección o simplemente no
+                        existe.
+                    </p>
+
+                    <!-- ACCIONES -->
+                    <div class="error-actions">
+                        <a href="../" class="button button-primary">
+                            <span aria-hidden="true">←</span>
+                            Volver al inicio
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- AÑO AUTOMÁTICO -->
+        <script>
+            document.getElementById("current-year").textContent = new Date().getFullYear();
+        </script>
+    </body>
+</html>
